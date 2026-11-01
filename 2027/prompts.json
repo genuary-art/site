@@ -1,0 +1,346 @@
+{
+  "year": 2027,
+  "genuaryPrompts": [
+    {
+      "day": 1,
+      "date": "2027-01-01",
+      "name": "Only 4 colors allowed, choose them well.",
+      "shorthand": "only-4-colors-allowed-choose-them-well",
+      "credit": [
+        "Petra Lint"
+      ],
+      "description": "Only 4 colors allowed, choose them well.",
+      "folderName": "01_only_4_colors_allowed_choose_them_well"
+    },
+    {
+      "day": 2,
+      "date": "2027-01-02",
+      "name": "Phyllotaxis with per-element noise.",
+      "shorthand": "phyllotaxis-with-per-element-noise",
+      "credit": [
+        "spiralmoth"
+      ],
+      "description": "Phyllotaxis with per-element noise.",
+      "folderName": "02_phyllotaxis_with_per_element_noise"
+    },
+    {
+      "day": 3,
+      "date": "2027-01-03",
+      "name": "Analog clock with a 13th hour.",
+      "shorthand": "analog-clock-with-a-13th-hour",
+      "credit": [
+        "Gustav Ohm"
+      ],
+      "description": "Analog clock with a 13th hour.",
+      "folderName": "03_analog_clock_with_a_13th_hour"
+    },
+    {
+      "day": 4,
+      "date": "2027-01-04",
+      "name": "Bayer dither with four grays.",
+      "shorthand": "bayer-dither-with-four-grays",
+      "credit": [
+        "checkerkat"
+      ],
+      "description": "Bayer dither with four grays.",
+      "folderName": "04_bayer_dither_with_four_grays"
+    },
+    {
+      "day": 5,
+      "date": "2027-01-05",
+      "name": "Plot the low bits of rand().",
+      "shorthand": "plot-the-low-bits-of-rand",
+      "credit": [
+        "Rune Halvorsen"
+      ],
+      "description": "Plot the least significant bits of a PRNG stream; the structure you find is the bug.",
+      "folderName": "05_plot_the_low_bits_of_rand"
+    },
+    {
+      "day": 6,
+      "date": "2027-01-06",
+      "name": "Moir\u00e9 from two rotated grids.",
+      "shorthand": "moire-from-two-rotated-grids",
+      "credit": [
+        "latticeghost"
+      ],
+      "description": "Moir\u00e9 from two rotated grids.",
+      "folderName": "06_moire_from_two_rotated_grids"
+    },
+    {
+      "day": 7,
+      "date": "2027-01-07",
+      "name": "Curl noise flow field.",
+      "shorthand": "curl-noise-flow-field",
+      "credit": [
+        "Aaron Veld"
+      ],
+      "description": "Curl noise flow field.",
+      "folderName": "07_curl_noise_flow_field"
+    },
+    {
+      "day": 8,
+      "date": "2027-01-08",
+      "name": "Verlet cloth tear.",
+      "shorthand": "verlet-cloth-tear",
+      "credit": [
+        "Lena Postma"
+      ],
+      "description": "Verlet cloth tear.",
+      "folderName": "08_verlet_cloth_tear"
+    },
+    {
+      "day": 9,
+      "date": "2027-01-09",
+      "name": "Build a city from one recursive split rule.",
+      "shorthand": "build-a-city-from-one-recursive-split-rule",
+      "credit": [
+        "blocksmith"
+      ],
+      "description": "Build a city from one recursive split rule.",
+      "folderName": "09_build_a_city_from_one_recursive_split_rule"
+    },
+    {
+      "day": 10,
+      "date": "2027-01-10",
+      "name": "Boids assemble into a letter.",
+      "shorthand": "boids-assemble-into-a-letter",
+      "credit": [
+        "flocktype"
+      ],
+      "description": "Boids assemble into a letter.",
+      "folderName": "10_boids_assemble_into_a_letter"
+    },
+    {
+      "day": 11,
+      "date": "2027-01-11",
+      "name": "Delaunay star chart of random magnitudes.",
+      "shorthand": "delaunay-star-chart-of-random-magnitudes",
+      "credit": [
+        "Ines Brander"
+      ],
+      "description": "Delaunay star chart of random magnitudes.",
+      "folderName": "11_delaunay_star_chart_of_random_magnitudes"
+    },
+    {
+      "day": 12,
+      "date": "2027-01-12",
+      "name": "Teletext block landscape.",
+      "shorthand": "teletext-block-landscape",
+      "credit": [
+        "teletext toon"
+      ],
+      "description": "Teletext block landscape.",
+      "folderName": "12_teletext_block_landscape"
+    },
+    {
+      "day": 13,
+      "date": "2027-01-13",
+      "name": "Slime mold solves a maze you drew at random.",
+      "shorthand": "slime-mold-solves-a-maze-you-drew-at-random",
+      "credit": [
+        "Physarum Phil"
+      ],
+      "description": "Grow a physarum transport network over a randomly generated maze until it solves it.",
+      "folderName": "13_slime_mold_solves_a_maze_you_drew_at_random"
+    },
+    {
+      "day": 14,
+      "date": "2027-01-14",
+      "name": "Tartan plaid from nested loops.",
+      "shorthand": "tartan-plaid-from-nested-loops",
+      "credit": [
+        "andy loom"
+      ],
+      "description": "Tartan plaid from nested loops.",
+      "folderName": "14_tartan_plaid_from_nested_loops"
+    },
+    {
+      "day": 15,
+      "date": "2027-01-15",
+      "name": "One continuous line drawing.",
+      "shorthand": "one-continuous-line-drawing",
+      "credit": [
+        "monoline mara"
+      ],
+      "description": "One continuous line drawing.",
+      "folderName": "15_one_continuous_line_drawing"
+    },
+    {
+      "day": 16,
+      "date": "2027-01-16",
+      "name": "Pendulum waves in harmonic motion.",
+      "shorthand": "pendulum-waves-in-harmonic-motion",
+      "credit": [
+        "harmonic hanna"
+      ],
+      "description": "Pendulum waves in harmonic motion.",
+      "folderName": "16_pendulum_waves_in_harmonic_motion"
+    },
+    {
+      "day": 17,
+      "date": "2027-01-17",
+      "name": "Evolve locomotion from three line segments.",
+      "shorthand": "evolve-locomotion-from-three-line-segments",
+      "credit": [
+        "Kasper Drijver"
+      ],
+      "description": "Evolve tiny walkers built from three connected line segments with a sine-driven joint controller.",
+      "folderName": "17_evolve_locomotion_from_three_line_segments"
+    },
+    {
+      "day": 18,
+      "date": "2027-01-18",
+      "name": "Corrupt one byte per frame.",
+      "shorthand": "corrupt-one-byte-per-frame",
+      "credit": [
+        "corrupt karin"
+      ],
+      "description": "Corrupt one byte per frame.",
+      "folderName": "18_corrupt_one_byte_per_frame"
+    },
+    {
+      "day": 19,
+      "date": "2027-01-19",
+      "name": "Self-avoiding random walk as plotter art.",
+      "shorthand": "self-avoiding-random-walk-as-plotter-art",
+      "credit": [
+        "plotted pearl"
+      ],
+      "description": "Self-avoiding random walk as plotter art.",
+      "folderName": "19_self_avoiding_random_walk_as_plotter_art"
+    },
+    {
+      "day": 20,
+      "date": "2027-01-20",
+      "name": "Flock that flees its own shadow.",
+      "shorthand": "flock-that-flees-its-own-shadow",
+      "credit": [
+        "umbra ukko"
+      ],
+      "description": "Flock that flees its own shadow.",
+      "folderName": "20_flock_that_flees_its_own_shadow"
+    },
+    {
+      "day": 21,
+      "date": "2027-01-21",
+      "name": "Fourier epicycles draw your name.",
+      "shorthand": "fourier-epicycles-draw-your-name",
+      "credit": [
+        "sine sofia"
+      ],
+      "description": "Fit the closed path of a name with epicycles via a DFT, then animate the rotating circles.",
+      "folderName": "21_fourier_epicycles_draw_your_name"
+    },
+    {
+      "day": 22,
+      "date": "2027-01-22",
+      "name": "Hyperbolic tiling in Poincar\u00e9 disk.",
+      "shorthand": "hyperbolic-tiling-in-poincare-disk",
+      "credit": [
+        "hyperion luu"
+      ],
+      "description": "Hyperbolic tiling in Poincar\u00e9 disk.",
+      "folderName": "22_hyperbolic_tiling_in_poincare_disk"
+    },
+    {
+      "day": 23,
+      "date": "2027-01-23",
+      "name": "Frost ferns via diffusion-limited aggregation.",
+      "shorthand": "frost-ferns-via-diffusion-limited-aggregation",
+      "credit": [
+        "frostfern frauke"
+      ],
+      "description": "Frost ferns via diffusion-limited aggregation.",
+      "folderName": "23_frost_ferns_via_diffusion_limited_aggregation"
+    },
+    {
+      "day": 24,
+      "date": "2027-01-24",
+      "name": "Kerning as gravitational attraction.",
+      "shorthand": "kerning-as-gravitational-attraction",
+      "credit": [
+        "em space emil"
+      ],
+      "description": "Kerning as gravitational attraction.",
+      "folderName": "24_kerning_as_gravitational_attraction"
+    },
+    {
+      "day": 25,
+      "date": "2027-01-25",
+      "name": "Two mirrors at an irrational angle.",
+      "shorthand": "two-mirrors-at-an-irrational-angle",
+      "credit": [
+        "irrational irina"
+      ],
+      "description": "Two mirrors at an irrational angle.",
+      "folderName": "25_two_mirrors_at_an_irrational_angle"
+    },
+    {
+      "day": 26,
+      "date": "2027-01-26",
+      "name": "Generative art in five lines of code.",
+      "shorthand": "generative-art-in-five-lines-of-code",
+      "credit": [
+        "golfed griet"
+      ],
+      "description": "Generative art in five lines of code.",
+      "folderName": "26_generative_art_in_five_lines_of_code"
+    },
+    {
+      "day": 27,
+      "date": "2027-01-27",
+      "name": "RGB layers that disagree about the shape.",
+      "shorthand": "rgb-layers-that-disagree-about-the-shape",
+      "credit": [
+        "rgb renske"
+      ],
+      "description": "RGB layers that disagree about the shape.",
+      "folderName": "27_rgb_layers_that_disagree_about_the_shape"
+    },
+    {
+      "day": 28,
+      "date": "2027-01-28",
+      "name": "FFT spectrum as city skyline.",
+      "shorthand": "fft-spectrum-as-city-skyline",
+      "credit": [
+        "fft felix"
+      ],
+      "description": "FFT spectrum as city skyline.",
+      "folderName": "28_fft_spectrum_as_city_skyline"
+    },
+    {
+      "day": 29,
+      "date": "2027-01-29",
+      "name": "Vanishing point that refuses to stay still.",
+      "shorthand": "vanishing-point-that-refuses-to-stay-still",
+      "credit": [
+        "drifting daan"
+      ],
+      "description": "Vanishing point that refuses to stay still.",
+      "folderName": "29_vanishing_point_that_refuses_to_stay_still"
+    },
+    {
+      "day": 30,
+      "date": "2027-01-30",
+      "name": "Map of a coastline eroding one pixel per frame.",
+      "shorthand": "map-of-a-coastline-eroding-one-pixel-per-frame",
+      "credit": [
+        "tidal tieke"
+      ],
+      "description": "Map of a coastline eroding one pixel per frame.",
+      "folderName": "30_map_of_a_coastline_eroding_one_pixel_per_frame"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-31",
+      "name": "Same stroke 10,000 times, each slightly wrong.",
+      "shorthand": "same-stroke-10000-times-each-slightly-wrong",
+      "credit": [
+        "slow stroke sven"
+      ],
+      "description": "Same stroke 10,000 times, each slightly wrong.",
+      "folderName": "31_same_stroke_10000_times_each_slightly_wrong"
+    }
+  ]
+}
