@@ -5,27 +5,26 @@
 }
 
 :root {
-  --bgcolor: #000;
-  --textcolor: #fff;
-  --highlight: #f09;
-  --highlight2: #09f;
+  --bgcolor: #001a12;
+  --textcolor: #d8f5e6;
+  --highlight: #3dffa0;   /* neon mint: links, ems, code */
+  --highlight2: #ff9e3d;  /* amber: nav and strong text */
   --textstrong: var(--highlight2);
-  --textstrongheader: var(--highlight);
+  --textstrongheader: var(--highlight2);
   --textstrongheadertoday: #fff;
   --texthighlight: var(--highlight);
   --textcode: var(--highlight);
-  --textlink: var(--highlight2);/*#4bf;*/
-  --textlinkhover: var(--highlight);
-  --infolink: var(--highlight2);
-  --infocolor: #888;
-  --infolinkhover: var(--highlight);
-  --footlink: #bbb;
-  --footcolor: #888;
-  --footlinkhover: #ddd;
-/*  --shadow: var(--highlight2);*/
-  --shadow: #551388;
-  --shadowblue: #133c88;
-  --shadowmute: #09f7;
+  --textlink: var(--highlight);
+  --textlinkhover: var(--highlight2);
+  --infolink: var(--highlight);
+  --infocolor: #6f9c85;
+  --infolinkhover: var(--highlight2);
+  --footlink: #7fae95;
+  --footcolor: #4e7a65;
+  --footlinkhover: #b7e8cd;
+  --shadow: #b35c1f;      /* amber-brown rope shadows, a.k.a. hemp */
+  --shadowblue: #1d7a52;  /* deep green letter shadow */
+  --shadowmute: #3dffa077;
 }
 
 body {
