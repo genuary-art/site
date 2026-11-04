@@ -2,7 +2,7 @@
 
 ## What is VIBRUARY?
 
-VIBRUARY is the LLM-assisted edition of GENUARY: an artificially generated month of time where we build code that makes beautiful things, this year with a little help from our artificial interns.
+VIBRUARY is the LLM-assisted edition of GENUARY: an artificially generated month where we build code that makes beautiful things. This year, "we" does a lot of interpretive dancing around the word.
 
 It's February 2027, and the forecast is 100% chance of generative art (and about 40% chance of hallucinated art), so I can also just tell you.
 
@@ -44,10 +44,11 @@ If something needs extra assumptions and you're not sure, pick some that inspire
 
 ## Can I use my LLM to generate the artwork?
 
-That's basically the whole point of VIBRUARY. Use whatever tools you like: autocomplete your shaders, let an agent write the physics, paste a sketch into a model and ship its output. Two honest suggestions though:
+That's basically the whole point of VIBRUARY. Use whatever tools you like: autocomplete your shaders, let an agent write the physics, paste a sketch into a model and ship its output. Three honest suggestions though:
 
 * Look at what you made before you post it. Taste is still your job.
 * It's nice to mention how you made it (human, LLM, or duet). Nobody will grade you for purity. There is no purity contest, only a making-things contest.
+* And maybe don't announce "I made this!" when what really happened is that you typed a sentence and a machine did the drawing. Ordering a painting doesn't make you a painter. The part where you look at it, cringe and say "no, try again" — *that's* where you show up as an artist.
 
 ## Do I need to make the thing on the day when the prompt is?
 

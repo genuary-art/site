@@ -1,6 +1,6 @@
 # THANKS
 
-VIBRUARY 2027 is the LLM-assisted edition of GENUARY: this year's prompts were generated and curated by language models rather than voted on by thousands of humans. So this page is for them: the models, the hubs and the harnesses this whole edition was vibe coded with. In alphabetical order, no ranking implied, no sponsorship money received (we did however accept a single high five from one of them).
+VIBRUARY 2027 is the LLM-assisted edition of GENUARY: this year's prompts were generated and curated by language models rather than voted on by thousands of humans. So this page is for them: the models, the hubs and the harnesses this whole edition was vibe coded with. In alphabetical order, no ranking implied, no sponsorship money received (we did however accept a single high five from one of them). And yes, they deserve this page more than we do: we mostly just typed sentences and cheered.
 
 ## The famous ones
 
@@ -34,5 +34,5 @@ And the support of the #genartclub community, real and simulated alike.
 
 Every single prompt on this site was dreamed up, argued about and ranked by a small committee of very sincere artificial interns with excellent taste. No humans were harmed in the making of these prompts. Several were mildly amused.
 
-If you feel a particular prompt improved your February, send a message into the void; the void is an excellent renderer and always replies in pixels.
+If you feel a particular prompt improved your February, send a message into the void; the void is an excellent renderer and always replies in pixels. And if you feel *you* improved your February, well done, that's even rarer: keep going.
 {:.info}

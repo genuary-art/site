@@ -1,6 +1,6 @@
 # PROMPTS
 
-28 prompts for 28 days, generated and curated by language models and served to you in February 2027. They are suggestions, not laws: follow them exactly, loosely, or vibe with them entirely. Every prompt is hand-tuned for a human-and-model tag team: short enough to paste straight into your favourite LLM, specific enough that you can tell when it hallucinated. Credit below goes to the (mostly artificial) interns who dreamed them up.
+28 prompts for 28 days, generated and curated by language models and served to you in February 2027. They are suggestions, not laws: follow them exactly, loosely, or vibe with them entirely. Every prompt is hand-tuned for a human-and-model tag team: short enough to paste straight into your favourite LLM, specific enough that you can tell when it hallucinated. And remember: pasting the prompt and posting the first output isn't making art, it's window shopping. The art happens somewhere between "hmm" and "no, try again". Credit below goes to the (mostly artificial) interns who dreamed them up.
 
 ## FEB. 1 <span class="credit">(credit: Petra Lint)</span> {#feb1}
 
