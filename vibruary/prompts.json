@@ -3,7 +3,7 @@
   "vibruaryPrompts": [
     {
       "day": 1,
-      "date": "2027-01-01",
+      "date": "2027-02-01",
       "name": "Only 4 colors allowed, choose them well.",
       "shorthand": "only-4-colors-allowed-choose-them-well",
       "credit": [
@@ -14,7 +14,7 @@
     },
     {
       "day": 2,
-      "date": "2027-01-02",
+      "date": "2027-02-02",
       "name": "Phyllotaxis with per-element noise.",
       "shorthand": "phyllotaxis-with-per-element-noise",
       "credit": [
@@ -25,7 +25,7 @@
     },
     {
       "day": 3,
-      "date": "2027-01-03",
+      "date": "2027-02-03",
       "name": "Analog clock with a 13th hour.",
       "shorthand": "analog-clock-with-a-13th-hour",
       "credit": [
@@ -36,7 +36,7 @@
     },
     {
       "day": 4,
-      "date": "2027-01-04",
+      "date": "2027-02-04",
       "name": "Bayer dither with four grays.",
       "shorthand": "bayer-dither-with-four-grays",
       "credit": [
@@ -47,8 +47,8 @@
     },
     {
       "day": 5,
-      "date": "2027-01-05",
-      "name": "Plot the low bits of rand().",
+      "date": "2027-02-05",
+      "name": "Plot the least significant bits of a PRNG stream; the structure you find is the bug.",
       "shorthand": "plot-the-low-bits-of-rand",
       "credit": [
         "Rune Halvorsen"
@@ -58,7 +58,7 @@
     },
     {
       "day": 6,
-      "date": "2027-01-06",
+      "date": "2027-02-06",
       "name": "Moiré from two rotated grids.",
       "shorthand": "moire-from-two-rotated-grids",
       "credit": [
@@ -69,7 +69,7 @@
     },
     {
       "day": 7,
-      "date": "2027-01-07",
+      "date": "2027-02-07",
       "name": "Curl noise flow field.",
       "shorthand": "curl-noise-flow-field",
       "credit": [
@@ -80,7 +80,7 @@
     },
     {
       "day": 8,
-      "date": "2027-01-08",
+      "date": "2027-02-08",
       "name": "Verlet cloth tear.",
       "shorthand": "verlet-cloth-tear",
       "credit": [
@@ -91,7 +91,7 @@
     },
     {
       "day": 9,
-      "date": "2027-01-09",
+      "date": "2027-02-09",
       "name": "Build a city from one recursive split rule.",
       "shorthand": "build-a-city-from-one-recursive-split-rule",
       "credit": [
@@ -102,7 +102,7 @@
     },
     {
       "day": 10,
-      "date": "2027-01-10",
+      "date": "2027-02-10",
       "name": "Boids assemble into a letter.",
       "shorthand": "boids-assemble-into-a-letter",
       "credit": [
@@ -113,7 +113,7 @@
     },
     {
       "day": 11,
-      "date": "2027-01-11",
+      "date": "2027-02-11",
       "name": "Delaunay star chart of random magnitudes.",
       "shorthand": "delaunay-star-chart-of-random-magnitudes",
       "credit": [
@@ -124,7 +124,7 @@
     },
     {
       "day": 12,
-      "date": "2027-01-12",
+      "date": "2027-02-12",
       "name": "Teletext block landscape.",
       "shorthand": "teletext-block-landscape",
       "credit": [
@@ -135,8 +135,8 @@
     },
     {
       "day": 13,
-      "date": "2027-01-13",
-      "name": "Slime mold solves a maze you drew at random.",
+      "date": "2027-02-13",
+      "name": "Grow a physarum transport network over a randomly generated maze until it solves it.",
       "shorthand": "slime-mold-solves-a-maze-you-drew-at-random",
       "credit": [
         "Physarum Phil"
@@ -146,7 +146,7 @@
     },
     {
       "day": 14,
-      "date": "2027-01-14",
+      "date": "2027-02-14",
       "name": "Tartan plaid from nested loops.",
       "shorthand": "tartan-plaid-from-nested-loops",
       "credit": [
@@ -157,7 +157,7 @@
     },
     {
       "day": 15,
-      "date": "2027-01-15",
+      "date": "2027-02-15",
       "name": "One continuous line drawing, no lifting the pen (or repositioning the cursor).",
       "shorthand": "one-continuous-line-drawing",
       "credit": [
@@ -168,7 +168,7 @@
     },
     {
       "day": 16,
-      "date": "2027-01-16",
+      "date": "2027-02-16",
       "name": "Pendulum waves in harmonic motion.",
       "shorthand": "pendulum-waves-in-harmonic-motion",
       "credit": [
@@ -179,8 +179,8 @@
     },
     {
       "day": 17,
-      "date": "2027-01-17",
-      "name": "Evolve locomotion from three line segments.",
+      "date": "2027-02-17",
+      "name": "Evolve tiny walkers built from three connected line segments with a sine-driven joint controller.",
       "shorthand": "evolve-locomotion-from-three-line-segments",
       "credit": [
         "Kasper Drijver"
@@ -190,7 +190,7 @@
     },
     {
       "day": 18,
-      "date": "2027-01-18",
+      "date": "2027-02-18",
       "name": "Corrupt one byte per frame.",
       "shorthand": "corrupt-one-byte-per-frame",
       "credit": [
@@ -201,7 +201,7 @@
     },
     {
       "day": 19,
-      "date": "2027-01-19",
+      "date": "2027-02-19",
       "name": "Self-avoiding random walk as plotter art.",
       "shorthand": "self-avoiding-random-walk-as-plotter-art",
       "credit": [
@@ -212,7 +212,7 @@
     },
     {
       "day": 20,
-      "date": "2027-01-20",
+      "date": "2027-02-20",
       "name": "Flock that flees its own shadow.",
       "shorthand": "flock-that-flees-its-own-shadow",
       "credit": [
@@ -223,8 +223,8 @@
     },
     {
       "day": 21,
-      "date": "2027-01-21",
-      "name": "Fourier epicycles draw your name.",
+      "date": "2027-02-21",
+      "name": "Fit the closed path of a name with epicycles via a DFT, then animate the rotating circles.",
       "shorthand": "fourier-epicycles-draw-your-name",
       "credit": [
         "sine sofia"
@@ -234,7 +234,7 @@
     },
     {
       "day": 22,
-      "date": "2027-01-22",
+      "date": "2027-02-22",
       "name": "Hyperbolic tiling in Poincaré disk.",
       "shorthand": "hyperbolic-tiling-in-poincare-disk",
       "credit": [
@@ -245,7 +245,7 @@
     },
     {
       "day": 23,
-      "date": "2027-01-23",
+      "date": "2027-02-23",
       "name": "Frost ferns via diffusion-limited aggregation.",
       "shorthand": "frost-ferns-via-diffusion-limited-aggregation",
       "credit": [
@@ -256,7 +256,7 @@
     },
     {
       "day": 24,
-      "date": "2027-01-24",
+      "date": "2027-02-24",
       "name": "Kerning as gravitational attraction.",
       "shorthand": "kerning-as-gravitational-attraction",
       "credit": [
@@ -267,7 +267,7 @@
     },
     {
       "day": 25,
-      "date": "2027-01-25",
+      "date": "2027-02-25",
       "name": "Two mirrors at an irrational angle.",
       "shorthand": "two-mirrors-at-an-irrational-angle",
       "credit": [
@@ -278,7 +278,7 @@
     },
     {
       "day": 26,
-      "date": "2027-01-26",
+      "date": "2027-02-26",
       "name": "Generative art in five lines of code.",
       "shorthand": "generative-art-in-five-lines-of-code",
       "credit": [
@@ -289,7 +289,7 @@
     },
     {
       "day": 27,
-      "date": "2027-01-27",
+      "date": "2027-02-27",
       "name": "RGB layers that disagree about the shape.",
       "shorthand": "rgb-layers-that-disagree-about-the-shape",
       "credit": [
@@ -300,7 +300,7 @@
     },
     {
       "day": 28,
-      "date": "2027-01-28",
+      "date": "2027-02-28",
       "name": "FFT spectrum as city skyline.",
       "shorthand": "fft-spectrum-as-city-skyline",
       "credit": [
@@ -308,39 +308,6 @@
       ],
       "description": "FFT spectrum as city skyline.",
       "folderName": "28_fft_spectrum_as_city_skyline"
-    },
-    {
-      "day": 29,
-      "date": "2027-01-29",
-      "name": "Vanishing point that refuses to stay still.",
-      "shorthand": "vanishing-point-that-refuses-to-stay-still",
-      "credit": [
-        "drifting daan"
-      ],
-      "description": "Vanishing point that refuses to stay still.",
-      "folderName": "29_vanishing_point_that_refuses_to_stay_still"
-    },
-    {
-      "day": 30,
-      "date": "2027-01-30",
-      "name": "Map of a coastline eroding one pixel per frame.",
-      "shorthand": "map-of-a-coastline-eroding-one-pixel-per-frame",
-      "credit": [
-        "tidal tieke"
-      ],
-      "description": "Map of a coastline eroding one pixel per frame.",
-      "folderName": "30_map_of_a_coastline_eroding_one_pixel_per_frame"
-    },
-    {
-      "day": 31,
-      "date": "2027-01-31",
-      "name": "Same stroke 10,000 times, each slightly wrong.",
-      "shorthand": "same-stroke-10000-times-each-slightly-wrong",
-      "credit": [
-        "slow stroke sven"
-      ],
-      "description": "Same stroke 10,000 times, each slightly wrong.",
-      "folderName": "31_same_stroke_10000_times_each_slightly_wrong"
     }
   ]
 }
