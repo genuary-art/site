@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <title>{% if page.title %}{{ page.title }} – {% endif %}VIBRUARY 2027</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VIBRUARY 2027: the LLM-assisted edition of GENUARY, an artificially generated month of time where we build code that makes beautiful things.">
+    <meta name="keywords" content="vibruary,genuary,art,code,generative,vibe coding,llm,creative,coding">
+    <meta name="theme-color" content="#003344">
+    <link rel="stylesheet" href="{{ './css/style.css?v=' | append: site.github.build_revision }}">
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://genuary.art/vibruary/">
+    <meta property="og:title" content="{% if page.title %}{{ page.title }} – {% endif %}VIBRUARY 2027">
+    <meta property="og:description" content="VIBRUARY is the LLM-assisted edition of GENUARY: an artificially generated month of time where we build code that makes beautiful things.">
+
+    <!-- Meta image URLs need to be absolute -->
+    <meta property="og:image" content="https://genuary.art/vibruary/img/vibruary-share-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://genuary.art/vibruary/">
+    <meta property="twitter:title" content="{% if page.title %}{{ page.title }} – {% endif %}VIBRUARY 2027">
+    <meta property="twitter:description" content="VIBRUARY is the LLM-assisted edition of GENUARY: an artificially generated month of time where we build code that makes beautiful things.">
+    <meta property="twitter:image" content="https://genuary.art/vibruary/img/vibruary-share-image.png">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>        
+          <div id="logo">
+            <!-- please do check out the code for our awesome logo! -->
+            <script src="logo.js"></script>
+          </div>
+      </header>
+      <nav>
+        <a href="./">HOME</a>
+        <a href="./prompts">PROMPTS</a>
+        <a href="./thanks">THANKS</a>
+        <a href="./faq">FAQ</a>
+      </nav>
+
+      <section>
+
+      {{ content }}
+
+      </section>
+
+      <footer>
+        <p id="privacy">Privacy disagreement: Privacy is over. Your presence on this webpage has been recorded and you are implicated. We don't do cookies or logs. But somebody else most certainly did.</p></footer>
+    </div>
+  </body>
+</html>

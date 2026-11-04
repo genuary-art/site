@@ -1,6 +1,6 @@
-// Genuary 2027 logo code, Copyright by Tjisse van der Draad
+// Vibruary 2027 logo code, Copyright by Tjisse van der Draad
 //
-// hello and welcome to the code. this year GENUARY is written in rope: every
+// hello and welcome to the code. this year VIBRUARY is written in rope: every
 // letter is a physical string (a chain of point masses integrated with verlet),
 // nailed to the page at its ends, pulled back into the shape of the letter by
 // weak springs, sagging a little under its own weight and swaying in a wind
@@ -16,7 +16,7 @@ gen_img=(anim)=>{
   let {min:U,max:G,floor:Z,abs:B,sin,cos,hypot:L,PI}=Math,TAU=PI*2;
 
   // init PRNG: deterministic per day
-  if(!seed)seed="GENUARY2027"+new Date().toISOString().slice(0,10);
+  if(!seed)seed="VIBRUARY2027"+new Date().toISOString().slice(0,10);
   PRNG=(s,a=9,b,c,d,R=(x=1)=>x*(x=d^d<<11,d=c,c=b,b=a,((a^=x^x>>>8^(b>>>19))>>>0)/2**32))=>([...s+1/0].map(e=>R(d^=e.charCodeAt()*a)),R);
   R=PRNG(seed);
 
@@ -44,22 +44,23 @@ gen_img=(anim)=>{
   // ---- the alphabet: letter skeletons in units, y up, cap height 15 ----
   ar=(x,y,rx,ry,a,b,n)=>F(n+1,i=>{let t=TAU*(a+(b-a)*i/n);return[x+rx*cos(t),y+ry*sin(t)]}); // sample an arc
   cn=(...a)=>[].concat(...a); // glue polylines together into one continuous string
-  LS={G:[9,[cn(ar(4.5,7.5,4.5,7.5,.18,1,22),[[5.8,7.5]])]], // G (yes it's one rope)
-      E:[8,[cn([[8,15],[0,15],[0,0],[8,0]]),[[0,7.5],[6.4,7.5]]]], // E + middle bar
-      N:[9,[cn([[0,0],[0,15],[9,0],[9,15]])]], // N
+  LS={V:[9,[cn([[0,15],[4.5,0],[9,15]])]], // V (one rope)
+      I:[3,[cn([[1.5,15],[1.5,0]])]], // I (just a stick)
       U:[9,[cn([[0,15],[0,6]],ar(4.5,6,4.5,6,.5,1,12),[[9,6],[9,15]])]], // U
-      A:[9,[cn([[0,0],[4.5,15],[9,0]]),[[1.3,5.5],[7.7,5.5]]]], // A + crossbar
+      B:[8,[cn([[0,0],[0,15]],ar(3.6,11.25,3.75,3.75,.5,-.5,12),[[0,7.5]]),
+             cn([[0,7.5]],ar(4,3.75,4,3.75,.5,-.5,12),[[0,0]])]], // B (one rope: spine + two bowls)
       R:[9,[cn([[0,0],[0,15],[4.4,15]],ar(4.4,10.6,4.4,4.4,.25,-.25,12),[[0,6.2]]),[[3.6,6.2],[9,0]]]], // R + leg
+      A:[9,[cn([[0,0],[4.5,15],[9,0]]),[[1.3,5.5],[7.7,5.5]]]], // A + crossbar
       Y:[9,[cn([[0,15],[4.5,7.2]]),cn([[9,15],[4.5,7.2],[4.5,0]])]], // Y (two ropes)
       2:[8.6,[cn([[0,11]],ar(4.3,11,4.3,4,.5,0,12),[[0,0],[8.6,0]])]], // digit 2
       0:[9,[cn(ar(4.5,7.5,4.5,7.5,.25,1.25,22))]], // digit 0
       7:[8.6,[cn([[0,15],[8.6,15],[2.4,0]])]]}; // digit 7
 
-  // ---- layout: GENUARY above, 2027 (a bit smaller) below ----
+  // ---- layout: VIBRUARY above, 2027 (a bit smaller) below ----
   gp=5.5; // letter gap in units
   gpy=4;  // gap between the year digits
   gv=3.2; // vertical gap between word and year
-  wd="GENUARY".split``,yr="2027".split``;
+  wd="VIBRUARY".split``,yr="2027".split``;
   ww=wd.reduce((a,c,i)=>a+LS[c][0]+gp,0)-gp; // word width in units
   ys=.38+.06*R(); // year scale
   yw=yr.reduce((a,c,i)=>a+LS[c][0]*ys+gpy*ys,0)-gpy*ys; // year width in units

@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "genuaryPrompts": [
+  "vibruaryPrompts": [
     {
       "day": 1,
       "date": "2027-01-01",
@@ -59,12 +59,12 @@
     {
       "day": 6,
       "date": "2027-01-06",
-      "name": "Moir\u00e9 from two rotated grids.",
+      "name": "Moiré from two rotated grids.",
       "shorthand": "moire-from-two-rotated-grids",
       "credit": [
         "latticeghost"
       ],
-      "description": "Moir\u00e9 from two rotated grids.",
+      "description": "Moiré from two rotated grids.",
       "folderName": "06_moire_from_two_rotated_grids"
     },
     {
@@ -158,12 +158,12 @@
     {
       "day": 15,
       "date": "2027-01-15",
-      "name": "One continuous line drawing.",
+      "name": "One continuous line drawing, no lifting the pen (or repositioning the cursor).",
       "shorthand": "one-continuous-line-drawing",
       "credit": [
         "monoline mara"
       ],
-      "description": "One continuous line drawing.",
+      "description": "One continuous line drawing, no lifting the pen (or repositioning the cursor).",
       "folderName": "15_one_continuous_line_drawing"
     },
     {
@@ -235,12 +235,12 @@
     {
       "day": 22,
       "date": "2027-01-22",
-      "name": "Hyperbolic tiling in Poincar\u00e9 disk.",
+      "name": "Hyperbolic tiling in Poincaré disk.",
       "shorthand": "hyperbolic-tiling-in-poincare-disk",
       "credit": [
         "hyperion luu"
       ],
-      "description": "Hyperbolic tiling in Poincar\u00e9 disk.",
+      "description": "Hyperbolic tiling in Poincaré disk.",
       "folderName": "22_hyperbolic_tiling_in_poincare_disk"
     },
     {
