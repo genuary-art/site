@@ -96,14 +96,14 @@ The light version is that February 2027 exists and you are reading this site any
 
 ## How is entering coding challenge prompts into an LLM similar to wire-heading?
 
-Suspiciously well, actually:
+You press a lever, you get a hit. That's the whole similarity, and it's uncomfortably complete:
 
-* You poke a tiny instruction into a big pile of stuff and see what lights up. That's exactly what we did in the 1960s, except the rope was copper and the hallucinations were called bugs.
-* The art is not in the machine, it's in the *tangle*: prompt engineering is just weaving with words, and a well-made prompt is a knot that holds meaning the way an AEC core held memory: by arrangement of otherwise boring material.
-* Both were accused of being "not real programming" because the interesting part happened in the craft of setting it up rather than in running it.
-* And both produce objects that are 90% structure and 10% magic, which is also the recipe for basically all generative art.
+* In the 1950s, Olds and Milner found rats would happily press a lever to stimulate their own pleasure centers, and if you gave them unlimited access they'd forget food, forget sex, forget rat things, and just press. Press until, well. You know.
+* Then somebody handed us a box that does the same thing: press a lever (type a prompt), get a hit of novel, pretty, *interesting* stuff directly into the meaning center. The art isn't feeding you anymore; it's stimulating you. The rat condition was never about the cheese.
+* The prompts on this site are, by design, little electrode taps into generative-art pleasure: "curl noise flow field" is not a meal, it's a pulse. You press lever, dopamine, press again, day 27 of 28, still pressing, when was the last time you made something because you were *hungry*?
+* The hopeful part: humans can notice they're on the pad. Rats couldn't. The fact that you're reading this FAQ at all suggests a rat that paused mid-press to look at the lever and go "huh, funny shape" — which is, incidentally, how half of generative art was invented.
 
-Where can you get some? The usual haunted electronics shop between the memory palace and the fortune teller. Failing that: any EE surplus store, hamfest or online auction; search for "AEC 500kHz core" if you want the real thing (fair warning: heavy little donuts, extremely satisfying to fidget with, no longer store anything), or just grab some paracord and retie last year's GENUARY logo by hand. The rope remembers.
+Where can I get some? You can't buy the original: electrodes are prescription-only, and the FDA has strong feelings. The consumer-grade version is already in your pocket, runs on infinite scrolls, and bills itself as "personalized". If you want the analog metaphor in physical form, an Arduino, a microswitch and a kind rat will set you back about 20 euros; the literature calls it intracranial self-stimulation, the cyberpunk novels call it wire-heading, and your feed calls it Tuesday.
 
 ## Is it true about the VIBRUARY Police
 
