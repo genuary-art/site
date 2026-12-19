@@ -1,0 +1,133 @@
+(def TAU: f32
+     6.28318530718)
+
+(defn perp [x: vec2f]: vec2f
+  (vec2f (- x.y) x.x))
+
+(defn bi->uni [x: f32]: f32
+  (-> x (+ 1.) (* 0.5)))
+
+(defn bi->uni [x: vec2f]: vec2f
+  (-> x (+ 1.) (* 0.5)))
+
+(defn bi->uni [x: vec3f]: vec3f
+  (-> x (+ 1.) (* 0.5)))
+
+(defn bi->uni [x: vec4f]: vec4f
+  (-> x (+ 1.) (* 0.5)))
+
+(defn uni->bi [x: f32]: f32
+  (-> x (* 2.) (- 1.)))
+
+(defn uni->bi [x: vec2f]: vec2f
+  (-> x (* 2.) (- 1.)))
+
+(defn uni->bi [x: vec3f]: vec3f
+  (-> x (* 2.) (- 1.)))
+
+(defn uni->bi [x: vec4f]: vec4f
+  (-> x (* 2.) (- 1.)))
+
+(defn min-dim [x: vec2f]: f32
+  (min x.x x.y))
+
+(defn max-dim [x: vec2f]: f32
+  (max x.x x.y))
+
+(defn (map T
+           U
+           C: u32)
+      [f: (Fn [T] U)
+       arr: [C: T]]: [C: U]
+      (let [@var out (zeroed-array)]
+        (for [i (array-length arr)]
+          (= (out i) (f (arr i))))
+        out))
+
+(defn (range C: u32)
+      []: [C: u32]
+      (let [@var arr (zeroed-array)]
+        (for [i (array-length arr)]
+          (= (arr i) i))
+        arr))
+
+(defn (prange C: u32)
+      []: [C: f32]
+      (map (fn [i]
+             (-> i f32 (/ (- (f32 C) 1.))))
+           (range)))
+
+(defn mix-exp [a: f32
+               b: f32
+               p: f32]: f32
+  (* a (pow (/ b a) p)))
+
+(defn cis [angle: f32]: vec2f
+  (vec2f (cos angle) (sin angle)))
+
+(defn normalized-window-dimensions []: vec2f
+  (/ (vec2f (.xy (window-resolution)))
+     (min (f32 (.x (window-resolution)))
+          (f32 (.y (window-resolution))))))
+
+(defn normalize-pos [pos: vec2f]: vec2f
+  (-> pos
+      (/ (vec2f (.xy (window-resolution))))
+      uni->bi
+      (* (normalized-window-dimensions))))
+
+(defn compute-foreach [n: u32
+                       f: (Fn [u32] ())]
+  (let [workgroup-count (+ (/ n 64u)
+                           (if (> (% n 64u) 0u)
+                             1u
+                             0u))
+        estimated-edge-size (u32 (ceil (pow (f32 workgroup-count) (/ 3.))))
+        edge-size (if (< (* estimated-edge-size
+                            estimated-edge-size
+                            estimated-edge-size)
+                         workgroup-count)
+                    (+ estimated-edge-size 1u)
+                    estimated-edge-size)
+        row-length (* 64u edge-size)
+        layer-length (* row-length edge-size)]
+    (dispatch-compute-shader
+      (fn []
+        (let [id (global-invocation-id)
+              index (+ id.x
+                       (* id.y row-length)
+                       (* id.z layer-length))]
+          (when (< index n)
+            (f index))))
+      (vec3u edge-size)
+      (vec3u 64u 1u 1u))))
+
+(defn compute-foreach [dimensions: vec2u
+                       f: (Fn [vec2u] ())]
+  (compute-foreach (* dimensions.x dimensions.y)
+                   (fn [i]
+                     (f (vec2u (% i dimensions.x)
+                               (/ i dimensions.x))))))
+
+(defn euclidean-mod [x: f32
+                     divisor: f32]: f32
+  (% (+ x
+        (* divisor
+           (abs (floor (/ x divisor)))))
+     divisor))
+
+(defn euclidean-mod [x: i32
+                     divisor: i32]: i32
+  (% (+ x
+        (* divisor (abs (/ x divisor))))
+     divisor))
+
+(defn euclidean-mod [x: vec2f
+                     divisor: vec2f]: vec2f
+  (vec2f (euclidean-mod x.x divisor.x)
+         (euclidean-mod x.y divisor.y)))
+
+(defn euclidean-mod [x: vec2i
+                     divisor: vec2i]: vec2i
+  (vec2i (euclidean-mod x.x divisor.x)
+         (euclidean-mod x.y divisor.y)))

@@ -97,7 +97,7 @@ Bauhaus Poster. Create a poster design inspired by the German art school [Bauhau
 
 Pen plotter ready.
 
-What if I don't have a plotter? How do I do this? For you, the ever-inquisitive genuarist, we wrote a special article on [how to plotter](plotter-ready) -- what to keep in mind, and handy code templates!!
+What if I don't have a plotter? How do I do this? For you, the ever-inquisitive genuarist, we wrote a special article on [how to plotter](/plotter-ready) -- what to keep in mind, and handy code templates!!
 {:.info}
 
 ## JAN. 23 <span class="credit">(credit: [PaoloCurtoni](https://www.paolocurtoni.com))</span> {#jan23}

@@ -5,27 +5,27 @@
 }
 
 :root {
-  --bgcolor: #000;
-  --textcolor: #fff;
-  --highlight: #f09;
-  --highlight2: #09f;
+  --bgcolor: #150014;
+  --textcolor: #fff4d4;
+  --highlight: #f2ba61;
+  --highlight2: #e07a3a;
   --textstrong: var(--highlight2);
   --textstrongheader: var(--highlight);
-  --textstrongheadertoday: #fff;
+  --textstrongheadertoday: #fff4d4;
   --texthighlight: var(--highlight);
   --textcode: var(--highlight);
-  --textlink: var(--highlight2);/*#4bf;*/
+  --textlink: var(--highlight2);
   --textlinkhover: var(--highlight);
   --infolink: var(--highlight2);
-  --infocolor: #888;
+  --infocolor: #a3807a;
   --infolinkhover: var(--highlight);
-  --footlink: #bbb;
-  --footcolor: #888;
-  --footlinkhover: #ddd;
-/*  --shadow: var(--highlight2);*/
-  --shadow: #551388;
-  --shadowblue: #133c88;
-  --shadowmute: #09f7;
+  --footlink: #c9ad94;
+  --footcolor: #8d6f68;
+  --footlinkhover: #fcdf8f;
+  --shadow: #661e3e;
+  --shadowblue: #480a35;
+  --shadowmute: #b76f3c88;
+  --prebg: #23001f;
 }
 
 body {
@@ -44,18 +44,20 @@ header, section, footer, nav {
   display:block;
 }
 
+/* logo is 20:7, max 40vh tall */
 header #logo {
-  max-width: 100vw;
-  max-height: 25vw;
-  height: 40vh; 
+  width: min(100%, 40vh * 20 / 7);
+  aspect-ratio: 20 / 7;
   margin: 0 auto;
 }
 
 header #logo img,
-header #logo canvas { 
-  max-width: 100%;
+header #logo canvas {
   display: block;
-  object-fit: contain;          
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
 }
 
 nav {
@@ -180,7 +182,7 @@ section ul li {
 
 
 section pre {
-  background:#111;
+  background: var(--prebg);
   border: solid 1px #000;
   border-radius: 0.25em;
   box-shadow: inset 0 0.25em 1em rgba(0,0,0,0.2);

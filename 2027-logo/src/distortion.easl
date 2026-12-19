@@ -1,0 +1,42 @@
+(import "utils.easl")
+
+(import "rand.easl")
+
+(defn generate-sin-distortion-layer [frequency: f32
+                                     amplitude: f32]: (Fn [vec2f] vec2f)
+  (let [align-dir (rand-circle)
+        push-dir (rand-circle)
+        phase (rand)]
+    (fn [pos]
+      (-> pos
+          (dot align-dir)
+          (* frequency)
+          (+ phase)
+          (* TAU)
+          cos
+          (* amplitude)
+          (* push-dir)))))
+
+(struct DistortionLayer
+  distortion: (Fn [vec2f] vec2f)
+  feedback-influence: f32
+  feedback-contribution: f32)
+
+(defn into [distortion: (Fn [vec2f] vec2f)]: DistortionLayer
+  (DistortionLayer distortion 1. 1.))
+
+(defn (merge-distortion-layers C: u32)
+      [layers: [C: DistortionLayer]]: (Fn [vec2f] vec2f)
+      (fn [pos]
+        (let [@var acc (vec2f 0.)
+              @var feedback-sum (vec2f 0.)]
+          (for [i (array-length layers)]
+            (let [layer (layers i)
+                  distortion (layer.distortion (+ pos
+                                                  (* layer.feedback-influence
+                                                     feedback-sum)))]
+              (+= acc distortion)
+              (+= feedback-sum
+                  (* distortion
+                     layer.feedback-contribution))))
+          acc)))

@@ -1,0 +1,99 @@
+; SDFs originally designed by Piter Pasma, translated to easl by Ella Hoeppner
+(defn corner-dist [a: f32
+                   b: f32]: f32
+  (if (and (> a 0.) (> b 0.))
+    (length (vec2f a b))
+    (max a b)))
+
+(defn corner-dist [a: f32
+                   b: f32
+                   r: f32]: f32
+  (- (corner-dist (+ a r) (+ b r))
+     r))
+
+(defn sd-g [pos: vec2f]: f32
+  (corner-dist (min pos.x (+ pos.y 1.))
+               (abs (corner-dist (- (abs pos.x) 4.)
+                                 (- (abs pos.y) 6.)
+                                 (if (> pos.x 0.)
+                                   0.
+                                   3.)))))
+
+(defn sd-e [pos: vec2f]: f32
+  (corner-dist (abs (corner-dist (- -4. pos.x)
+                                 (- (abs (- (abs pos.y) 3.)) 3.)))
+               (- pos.x 3.)))
+
+(defn sd-n [pos: vec2f]: f32
+  (corner-dist (abs (corner-dist (- pos.y 6.)
+                                 (- (abs pos.x) 4.)
+                                 (if (< pos.x 0.)
+                                   0.
+                                   3.)))
+               (- -6. pos.y)))
+
+(defn sd-u [pos: vec2f]: f32
+  (corner-dist (abs (corner-dist (- -6. pos.y)
+                                 (- (abs pos.x) 4.)
+                                 (if (> pos.x 0.)
+                                   0.
+                                   3.)))
+               (- pos.y 6.)))
+
+(defn sd-a [pos: vec2f]: f32
+  (corner-dist (abs (max (- (abs (- 6. (abs (+ pos.y 6.)))))
+                         (corner-dist (- pos.y 6.)
+                                      (- (abs pos.x) 4.)
+                                      3.)))
+               (- -6. pos.y)))
+
+(defn sd-r [pos: vec2f]: f32
+  (corner-dist (abs (corner-dist (if (> pos.y 0.)
+                                   (- (abs (- pos.y 3.)) 3.)
+                                   pos.y)
+                                 (- (abs pos.x) 4.)
+                                 (if (< pos.x 0.)
+                                   0.
+                                   3.)))
+               (- -6. pos.y)))
+
+(defn sd-y [pos: vec2f]: f32
+  (max (corner-dist (min (abs (corner-dist (- -4. pos.x) (- pos.y) 3.))
+                         (abs (corner-dist (- pos.x 4.)
+                                           (- -11. pos.y)
+                                           3.)))
+                    (- pos.y 6.))
+       (- pos.x 4.)))
+
+(defn sd-2 [pos: vec2f]: f32
+  (min (abs (if (< pos.x 0.)
+              (corner-dist (- (abs (+ pos.y 3.)) 3.)
+                           (- -4. pos.x)
+                           (if (< pos.y -3.)
+                             0.
+                             3.))
+              (corner-dist (- (abs (- pos.y 3.)) 3.)
+                           (- pos.x 4.)
+                           3.)))
+       (corner-dist (- (abs (+ pos.x
+                               (if (< pos.y 0.)
+                                 -1.5
+                                 1.5)))
+                       1.5)
+                    (abs (- (abs pos.y) 6.)))))
+
+(defn sd-7 [pos: vec2f]: f32
+  (corner-dist (corner-dist (abs (corner-dist (- pos.x 4.) (- pos.y 6.) 3.))
+                            (- -4. pos.x))
+               (- -6. pos.y)))
+
+(defn sd-genuary-27 [pos: vec2f]: f32
+  (min (sd-g (- pos (vec2f -50. 0.)))
+       (sd-e (- pos (vec2f -38. 0.)))
+       (sd-n (- pos (vec2f -26. 0.)))
+       (sd-u (- pos (vec2f -14. 0.)))
+       (sd-a (- pos (vec2f -2. 0.)))
+       (sd-r (- pos (vec2f 10. 0.)))
+       (sd-y (- pos (vec2f 22. 0.)))
+       (sd-2 (- pos (vec2f 38. 0.)))
+       (sd-7 (- pos (vec2f 50. 0.)))))

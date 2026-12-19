@@ -1,0 +1,235 @@
+(import "utils.easl")
+
+(import "rand.easl")
+
+(import "genuary.easl")
+
+(import "palette.easl")
+
+(import "distortion.easl")
+
+(struct Particle
+  pos: vec2f
+  velocity: vec2f)
+
+(var particles: [Particle])
+
+(var grid: [vec2f])
+
+(var grid-resolution: vec2u)
+
+(var drag-factor: f32)
+
+(var palette: (Fn [vec2f] vec3f))
+
+(var distortion: (Fn [vec2f] vec2f))
+
+(var initialization-timestamp: f32)
+
+(defn grid-dimensions []: vec2f
+  (-> grid-resolution
+      vec2f
+      (/ <> (min-dim <>))))
+
+(defn sd-text [pos: vec2f]: f32
+  (let [scale 22.]
+    (- (/ (sd-genuary-27 (* (-> pos (+ <> (distortion <>)))
+                            scale))
+          scale)
+       0.05)))
+
+(defn randomize-particles []
+  (compute-foreach (length particles)
+                   (fn [i]
+                     (set-rand-seed i)
+                     (= (particles i)
+                        (Particle (vec2f (* (.x (grid-dimensions))
+                                            (uni->bi (rand)))
+                                         (.y (grid-dimensions)))
+                                  (* 0.005
+                                     (cis
+                                       (* TAU
+                                          (+ 0.75
+                                             (* 0.1 (uni->bi (rand))))))))))))
+
+(defn update-particles []
+  (compute-foreach (length particles)
+                   (fn [i]
+                     (let [@var particle (particles i)
+                           text-p (smoothstep -0.005
+                                              0.005
+                                              (sd-text particle.pos))
+                           inside-text (< (sd-text particle.pos) 0.)
+                           dir (normalize particle.velocity)
+                           perp-dir (perp dir)
+                           read-sensor (fn [pos]
+                                         (match (world-pos->grid-coords pos)
+                                           None 0.
+                                           (Some i) (.x (grid i))))
+                           sensor-dist (mix 0.0125 0.06 text-p)
+                           sensor-spread 0.125
+                           sensor-a (read-sensor (+ particle.pos
+                                                    (* sensor-dist dir)
+                                                    (* sensor-dist
+                                                       -1.
+                                                       sensor-spread
+                                                       perp-dir)))
+                           sensor-b (read-sensor (+ particle.pos
+                                                    (* sensor-dist dir)
+                                                    (* sensor-dist
+                                                       sensor-spread
+                                                       perp-dir)))]
+                       (+= particle.velocity
+                           (* 0.0005
+                              (mix-exp 1. 3. text-p)
+                              (if (== (% i 6u) 0)
+                                1.2
+                                -1.)
+                              (* perp-dir
+                                 (- sensor-a sensor-b))))
+                       (*= particle.velocity
+                           (pow drag-factor
+                                (mix-exp 4. 1. text-p)))
+                       (+= particle.pos
+                           (* particle.velocity))
+                       (= particle.pos
+                          (-> particle.pos
+                              (/ (grid-dimensions))
+                              bi->uni
+                              (euclidean-mod ~1.)
+                              uni->bi
+                              (* (grid-dimensions))))
+                       (= (particles i) particle)
+                       (match (world-pos->grid-coords particle.pos)
+                         None ()
+                         (Some i) (+= (grid i)
+                                      (mix (vec2f 0.036 0.072)
+                                           (vec2f 0.018 0.036)
+                                           text-p)))))))
+
+(defn diffuse-grid []
+  (compute-foreach grid-resolution
+                   (fn [coords]
+                     (let [value (grid (+ coords.x
+                                          (* grid-resolution.x coords.y)))
+                           @var sum ~0.
+                           @var count 0.]
+                       (for [x 3i]
+                         (for [y 3i]
+                           (let [offset-coords (euclidean-mod
+                                                 (- (+ (vec2i coords)
+                                                       (vec2i x y))
+                                                    (vec2i 1i))
+                                                 (vec2i grid-resolution))]
+                             (when (and (any (!= offset-coords ~0i))
+                                        (all (>= offset-coords ~0i))
+                                        (all (< offset-coords
+                                                (vec2i grid-resolution))))
+                               (+= sum
+                                   (grid (+ offset-coords.x
+                                            (* (i32 grid-resolution.x)
+                                               offset-coords.y))))
+                               (+= count 1.)))))
+                       (= (grid (+ coords.x
+                                   (* grid-resolution.x coords.y)))
+                          (* (mix value
+                                  (/ sum count)
+                                  (vec2f 0.1 0.4))
+                             (vec2f 0.95 0.97)))))))
+
+(defn world-pos->grid-coords [pos: vec2f]: (Option u32)
+  (let [pos (/ pos (grid-dimensions))]
+    (when (or (any (<= pos ~-1.))
+              (any (>= pos ~1.)))
+      (return None))
+    (let [grid-x (u32 (* (f32 grid-resolution.x)
+                         (bi->uni pos.x)))
+          grid-y (u32 (* (f32 grid-resolution.y)
+                         (bi->uni pos.y)))]
+      (Some (+ grid-x
+               (* grid-resolution.x grid-y))))))
+
+(defn render-grid []
+  (dispatch-render-shaders
+    (fn []
+      ([(vec4f -1. -1. 0. 1.)
+        (vec4f -1. 3. 0. 1.)
+        (vec4f 3. -1. 0. 1.)]
+       (vertex-index)))
+    (fn []
+      (let [pos (-> (.xy (position))
+                    (/ (vec2f (.xy (window-resolution))))
+                    uni->bi
+                    (* (normalized-window-dimensions))
+                    (* (max-dim (/ (grid-dimensions)
+                                   (normalized-window-dimensions))))
+                    (* (vec2f 1. -1.)))]
+        (match (world-pos->grid-coords pos)
+          None (discard)
+          (Some i)
+           (vec4f (palette
+                    (* (vec2f (pow (clamp 0. 1. (.x (grid i)))
+                                   0.5)
+                              (tanh
+                                (+ (* -0.5
+                                      (- 1.
+                                         (smoothstep -0.025
+                                                     0.04
+                                                     (sd-text pos))))
+                                   (* 2.
+                                      (- (.x (grid i)) (.y (grid i)))))))
+                       (smoothstep 0.
+                                   0.5
+                                   (- 1.
+                                      (/ (abs pos.y)
+                                         (.y (grid-dimensions)))))
+                       (smoothstep 0.
+                                   0.15
+                                   (- 1.
+                                      (/ (abs pos.x)
+                                         (.x (grid-dimensions)))))))
+                  1.))))
+    3u))
+
+(defn initialize []
+  (= initialization-timestamp
+     (window-time))
+  (set-rand-seed (system-entropy))
+  (= particles
+     (zeroed-array 1000000))
+  (= grid-resolution
+     (vec2u 2000u 700u))
+  (= grid
+     (zeroed-array (* grid-resolution.x
+                      grid-resolution.y)))
+  (= palette
+     (generate-2d-palette (PaletteParams 0.38 0.25 0.05 0.99)))
+  (= distortion
+     (merge-distortion-layers
+       (map (fn [p]
+              (DistortionLayer (generate-sin-distortion-layer
+                                 (mix-exp 0.5 8. p)
+                                 (mix-exp 0.075 0.005 p))
+                               0.75
+                               1.))
+            (prange): [7: f32])))
+  (randomize-particles))
+
+@cpu
+(defn main []
+  (initialize)
+  (spawn-window (fn []
+                  (when (mouse-just-down?)
+                    (initialize))
+                  (= drag-factor
+                     (mix-exp 0.9999
+                              0.99
+                              (min 1.
+                                   (* 1.
+                                      (- (window-time)
+                                         initialization-timestamp)))))
+                  (for [2u]
+                    (update-particles)
+                    (diffuse-grid))
+                  (render-grid)
+                  (print (/ (window-delta-time))))))

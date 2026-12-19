@@ -1,0 +1,35 @@
+(import "utils.easl")
+
+@local
+(var rand-state: u32)
+
+(defn hash [@var x: u32]: u32
+  (+= x (<< x 10))
+  (= x (^ x (>> x 6)))
+  (+= x (<< x 3))
+  (= x (^ x (>> x 11)))
+  (+= x (<< x 15))
+  x)
+
+(defn lowbias32 [@var x: u32]: u32
+  (= x (^ x (>> x 16)))
+  (*= x 2146121005u)
+  (= x (^ x (>> x 15)))
+  (*= x 2221713035u)
+  (= x (^ x (>> x 16)))
+  x)
+
+(defn set-rand-seed [x: u32]
+  (= rand-state (lowbias32 x)))
+
+(defn rand []: f32
+  (+= rand-state 2654435769u)
+  (/ (+ (f32 (>> (lowbias32 rand-state) 8u))
+        0.5)
+     16777216.))
+
+(defn rand [maximum: f32]: f32
+  (* maximum (rand)))
+
+(defn rand-circle []: vec2f
+  (cis (rand TAU)))

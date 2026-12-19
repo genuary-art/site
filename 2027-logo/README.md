@@ -1,0 +1,1 @@
+`./src/` contains the easl source code. `./build/` contains the compiled version of that source code, compiled with version 0.3.0 of the [easl compiler](https://github.com/Ella-Hoeppner/easl_cli). You can rebuild the code for yourself with `easl compile --web src/main.easl -o build`.

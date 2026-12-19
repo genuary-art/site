@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="{{ site.description }}">
     <meta name="keywords" content="{{ site.keywords }}">
-    <meta name="theme-color" content="#003344">
+    <meta name="theme-color" content="#150014">
     <link rel="stylesheet" href="{{ './css/style.css?v=' | append: site.github.build_revision }}">
-    <link rel="icon" type="image/png" href="/img/gen.png" />
+    <link rel="icon" type="image/png" href="/img/genuary2027-favicon.png" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -17,14 +17,14 @@
     <meta property="og:description" content="{{ site.description }}">
 
     <!-- Meta image URLs need to be absolute -->
-    <meta property="og:image" content="https://genuary.art/img/gen.png">
+    <meta property="og:image" content="https://genuary.art/img/genuary2027-share.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://genuary.art/">
     <meta property="twitter:title" content="{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}">
     <meta property="twitter:description" content="{{ site.description }}">
-    <meta property="twitter:image" content="https://genuary.art/img/gen.png">
+    <meta property="twitter:image" content="https://genuary.art/img/genuary2027-share.jpg">
   </head>
   <body>
     <div class="wrapper">
@@ -36,7 +36,7 @@
       </header>
       <nav>
         <a href="./">HOME</a>
-        <a href="./prompts">PROMPTS</a>
+        {% if page.dir == "/" %}<a href="./themes">THEMES</a>{% else %}<a href="./prompts">PROMPTS</a>{% endif %}
         <a href="./thanks">THANKS</a>
         <a href="./faq">FAQ</a>
       </nav>
@@ -48,7 +48,7 @@
       </section>
 
       <footer>
-        <p id="privacy">Privacy disagreement: Privacy is over. Your presence on this webpage has been recorded and you are implicated. We don't do cookies or logs. But somebody else most certainly did.</p></footer>
+        <p id="privacy">Privacy notice: We don't keep cookies or logs, but we can't help you if some god-like AI breaks encryption and destroys the internet. Stay safe out there!</p></footer>
     </div>
   </body>
 </html>

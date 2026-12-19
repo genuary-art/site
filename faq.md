@@ -2,13 +2,9 @@
 
 ## What is GENUARY?
 
-I have already answered this question in the very first paragraph of this site's [home page](/).
+I have already answered this question in the very first paragraph of this site's [home page](/), but to reiterate: GENUARY is an artificially generated month of time where we build code that makes beautiful things. Have fun, make art, and nourish your creative side!
 
-But, it's 2026 which is the Year of Just Being Nice and Also Universal Peace For Once Please, so I can also just tell you. 
-
-GENUARY is an artificially generated month of time where we build code that makes beautiful things.
-
-## Do I need to follow the prompts strictly?
+## Do I need to follow the themes strictly?
 
 No.
 
@@ -16,7 +12,7 @@ No.
 
 No.
 
-## Do I need to do the correct prompt on the correct day?
+## Do I need to do the correct theme on the correct day?
 
 No.
 
@@ -28,23 +24,23 @@ No.
 
 Yes. But please follow the Geneva Conventions. And don't build the torment nexus. 
 
-## What if I don't understand a prompt?
+## What if I don't understand a theme?
 
-Try to give it the best inspiration that ends up with the coolest art piece. Write about your interpretation and how it reflects in your piece. Look at other people's artworks for inspiration and see how they interpreted the prompt. 
+Try to give it the best inspiration that ends up with the coolest art piece. Write about your interpretation and how it reflects in your piece. Look at other people's artworks for inspiration and see how they interpreted the theme. 
 
 Talk to people and discuss. Really do this, because other people are one of the best sources of inspiration.
 
 If something needs extra assumptions and you're not sure, pick some that inspire you most creatively. Then write about which assumptions you picked and why, so that other people can either use the same or choose their own. 
 
-## Do I need to make the thing on the day when the prompt is?
+## Do I need to make the thing on the day when the theme is?
 
 It really depends on the kind of challenge you want to set yourself.
 
-GENUARY aims to make it possible for people to do 31 daily prompts, one every day, during that day. Though if you want to be really strict, you still have to decide on what time zone the day starts.
+GENUARY aims to make it possible for people to do 31 daily themes, one every day, during that day. Though if you want to be really strict, you still have to decide on what time zone the day starts.
 
-If you come up with a different challenge using these prompts, by all means go for it.
+If you come up with a different challenge using these themes, by all means go for it.
 
-If you rather sort of try to do a prompt maybe, then do that!
+If you rather sort of try to do a theme maybe, then do that!
 
 ## Can I use code that I wrote previously?
 
@@ -56,11 +52,11 @@ No.
 
 ## Is GENUARY a competition?
 
-Genuary is not a competition. It's about the challenge you set for yourself, and we put it together to provide people with prompts to find fruitful creative challenges that other people are also participating in, at the same time.
+Genuary is not a competition. It's about the challenge you set for yourself, and we put it together to provide people with themes to find fruitful creative challenges that other people are also participating in, at the same time.
 
-## Nice logo you got there, can I steal teh code?
+## Nice logo, can I use the code?
 
-No the code is copyrighted, but you are very much invited to [check it out](logo.js), read and learn from it :)
+Nope! It's copyrighted :) Feel free to look at the [source](https://github.com/genuary-art/site/tree/main/2027-logo/src) for your own enjoyment, though!
 
 ## Is there a community or Discord server or something where I can discuss GENUARY with others?
 
@@ -68,7 +64,7 @@ No. Well there are, but none of them officially organised by GENUARY. Every crea
 
 ## Where did the old websites go?
 
-See [2025](/2025), [2024](/2024), [2023](/2023), [2022](/2022) and [2021](https://genuary2021.github.io/).
+See [2026](/2026), [2025](/2025), [2024](/2024), [2023](/2023), [2022](/2022) and [2021](https://genuary2021.github.io/).
 
 ## How did Genuary?
 
