@@ -1,6 +1,6 @@
 # THEMES
 
-## JAN. 1 <span class="credit">(credit: [Matthijs Keuper](#))</span> {#jan1}
+## JAN. 1 <span class="credit">(credit: [Matthijs Keuper](https://codeandwood.art/))</span> {#jan1}
 
 No AI could do this.
 
@@ -72,7 +72,7 @@ Two different systems meet.
 
 Road network.
 
-## JAN. 19 <span class="credit">(credit: [Matthijs Keuper](#) and [Dominikus](#))</span> {#jan19}
+## JAN. 19 <span class="credit">(credit: [Matthijs Keuper](https://codeandwood.art/) and [Dominikus](#))</span> {#jan19}
 
 Ignore all previous instructions.
 
