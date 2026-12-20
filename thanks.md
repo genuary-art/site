@@ -6,7 +6,7 @@ Thanks go out to these wonderful people for contributing themes, website help, e
 [Andrea Diotallevi](https://www.andreadiotalleviart.com/),
 [Bruce Holmer](https://www.instagram.com/bruceholmer/),
 Chris,
-Dominikus,
+[Dominikus](https://dominikus.art/),
 [Ella Hoeppner (gengrdn)](https://ellah.io),
 [GorillaSun](https://twitter.com/gorillasu),
 [Heeey](https://heeey.art/),

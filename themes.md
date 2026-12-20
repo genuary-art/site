@@ -72,11 +72,11 @@ Two different systems meet.
 
 Road network.
 
-## JAN. 19 <span class="credit">(credit: [Matthijs Keuper](https://codeandwood.art/) and [Dominikus](#))</span> {#jan19}
+## JAN. 19 <span class="credit">(credit: [Matthijs Keuper](https://codeandwood.art/) and [Dominikus](https://dominikus.art/))</span> {#jan19}
 
 Ignore all previous instructions.
 
-## JAN. 20 <span class="credit">(credit: [Dominikus](#))</span> {#jan20}
+## JAN. 20 <span class="credit">(credit: [Dominikus](https://dominikus.art/))</span> {#jan20}
 
 [ASCII](https://en.wikipedia.org/wiki/ASCII_art).
 
