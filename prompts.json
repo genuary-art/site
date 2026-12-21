@@ -156,8 +156,8 @@
       "date": "2027-01-16",
       "name": "No screen.",
       "shorthand": "no-screen",
-      "credit": ["Motus Art (Owen)"],
-      "creditUrl": ["#"],
+      "credit": ["Motus Art"],
+      "creditUrl": ["https://www.instagram.com/motus_art/"],
       "description": "No screen. Make something that doesn't output on a screen.",
       "folderName": "16_no_screen"
     },
@@ -236,8 +236,8 @@
       "date": "2027-01-24",
       "name": "GRAV.",
       "shorthand": "grav",
-      "credit": ["Motus Art (Owen)"],
-      "creditUrl": ["#"],
+      "credit": ["Motus Art"],
+      "creditUrl": ["https://www.instagram.com/motus_art/"],
       "description": "[GRAV (Groupe de Recherche d'Art Visuel)](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%27Art_Visuel).",
       "folderName": "24_grav"
     },

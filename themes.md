@@ -60,7 +60,7 @@ Ancient technology.
 
 Pixel sorting.
 
-## JAN. 16 <span class="credit">(credit: [Motus Art (Owen)](#))</span> {#jan16}
+## JAN. 16 <span class="credit">(credit: [Motus Art](https://www.instagram.com/motus_art/))</span> {#jan16}
 
 No screen. Make something that doesn't output on a screen.
 
@@ -92,7 +92,7 @@ Things I don't understand.
 
 [Strudel.cc](https://strudel.cc).
 
-## JAN. 24 <span class="credit">(credit: [Motus Art (Owen)](#))</span> {#jan24}
+## JAN. 24 <span class="credit">(credit: [Motus Art](https://www.instagram.com/motus_art/))</span> {#jan24}
 
 [GRAV (Groupe de Recherche d'Art Visuel)](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%27Art_Visuel).
 
